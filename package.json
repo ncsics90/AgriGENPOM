@@ -1,0 +1,22 @@
+{
+  "name": "agrigenpom",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ncsics90/AgriGENPOM.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ncsics90/AgriGENPOM/issues"
+  },
+  "homepage": "https://github.com/ncsics90/AgriGENPOM#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.55.1",
+    "@types/node": "^24.6.1"
+  }
+}
